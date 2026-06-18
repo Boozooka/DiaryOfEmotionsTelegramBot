@@ -1,0 +1,2 @@
+create table users (user_id bigint primary key, username varchar(32) not null);
+create table emotions (emotion_id bigint primary key auto_increment, value varchar(20) not null, owner_id bigint not null, date date not null, is_waiting_description bit not null default 0, description varchar(500));
